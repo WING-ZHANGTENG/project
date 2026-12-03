@@ -169,6 +169,10 @@ wcs:
     # WCS设备查询接口：GET，返回 {"code":200,"data":[{"code":"","name":"","ip":"","isOnline":1,"state":0,"locationCode":""}]}
     deviceInfoApi: /wms/deviceInfo/list
     deviceInfoTimeoutMs: 5000
+    # P4出库前检查巷道堆垛机是否可以执行。
+    p4MiniLoadCheckApi: /wms/checkMiniLoad
+    p4MiniLoadConnectTimeoutMs: 3000
+    p4MiniLoadReadTimeoutMs: 5000
 
 
 mes:
@@ -191,6 +195,9 @@ seagate:
     # 首次调用计入次数；失败后间隔5秒，最多尝试3次，任意一次成功即停止。
     pwain-max-attempts: 3
     pwain-retry-interval-ms: 5000
+    # 单轮最多并行处理的拆分箱码数，以及单箱Redis防重锁的最大持有时间。
+    pwain-retry-batch-size: 200
+    pwain-lock-lease-seconds: 120
 
 xj:
     finishGoodsP1Api: http://127.0.0.1:8088/seagate/p1/finished-goods
@@ -209,7 +216,7 @@ xj:
         outbound:
             # Fair-lock queue wait and fail-safe lease for P4 outbound creation.
             lock-wait-seconds: 15
-            lock-lease-seconds: 60
+            lock-lease-seconds: 180
     p6:
         # FIS CURRENT_ATTRIBUTES query endpoint for HDD serial numbers.
         fis-url: http://woopiffsl08c.seagate.com:8080/Getput?TYPE=GET&CLA=STRK

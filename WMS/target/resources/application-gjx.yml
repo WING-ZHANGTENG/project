@@ -123,6 +123,10 @@ isTest: true
 
 wcs:
     baseUrl: http://localhost:8007/wcs
+    contextPath: /wcs
+    p4MiniLoadCheckApi: /wms/checkMiniLoad
+    p4MiniLoadConnectTimeoutMs: 3000
+    p4MiniLoadReadTimeoutMs: 5000
 
 
 mes:

@@ -145,6 +145,9 @@ wcs:
     contextPath: /wcs
     api: /wms/sendOutTask
     cancelApi: /ams/communication/api/wms2rcs/tasks/cancel
+    p4MiniLoadCheckApi: /wms/checkMiniLoad
+    p4MiniLoadConnectTimeoutMs: 3000
+    p4MiniLoadReadTimeoutMs: 5000
 
 
 mes:
@@ -179,7 +182,7 @@ xj:
         outbound:
             # Fair-lock queue wait and fail-safe lease for P4 outbound creation.
             lock-wait-seconds: 15
-            lock-lease-seconds: 60
+            lock-lease-seconds: 180
     p9:
         carton-query-url: https://api-dev.seagate.com/rest/iscm/asrs/queryP9Inventory
         batch-validation-url: ""
