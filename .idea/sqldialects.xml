@@ -45,5 +45,7 @@
     <file url="file://$PROJECT_DIR$/WMS/target/sql/startup/047_warn_msg_warehouse_device_type.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/WMS/target/sql/startup/048_device_alarm_overview_menu.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/WMS/target/sql/startup/049_p4_test_inbound_sys_config.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/WMS/target/sql/startup/050_p1_outbound_request.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/WMS/target/sql/startup/051_p9_carton_api_v2.sql" dialect="MySQL" />
   </component>
 </project>

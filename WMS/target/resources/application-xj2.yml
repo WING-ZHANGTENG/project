@@ -234,10 +234,10 @@ xj:
             # Replace P6_PICKING_OUT after the physical endpoint is confirmed.
             picking-to-cell-code: P6_PICKING_OUT
     p9:
-        # P9 carton attributes query service. Replace this placeholder with the confirmed Seagate URL.
-        carton-query-url: http://127.0.0.1:8088/seagate/p9/carton
-        # Validate_Batch_ASRS_Carton endpoint. Keep empty until the confirmed environment URL is supplied.
-        batch-validation-url: ""
+        # P9 GetCartonStatus endpoint.
+        carton-query-url: https://stg-sms.seagate.com/PckWebJsonAutoTest/Auto/GetCartonStatus
+        # P9 Validate_Batch_Cartons endpoint.
+        batch-validation-url: https://stg-sms.seagate.com/PckWebJsonAutoTest/Auto/Validate_Batch_Cartons
         batch-request-field: cartonIds
         connect-timeout-ms: 10000
         read-timeout-ms: 10000
