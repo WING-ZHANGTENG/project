@@ -48,5 +48,8 @@
     <file url="file://$PROJECT_DIR$/WMS/target/sql/startup/050_p1_outbound_request.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/WMS/target/sql/startup/051_p9_carton_api_v2.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/WMS/target/sql/startup/052_p1_inbound_sync_lock_config.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/WMS/target/sql/startup/053_p1_empty_container_config.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/WMS/target/sql/startup/054_inventory_transaction_weight.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/WMS/target/sql/startup/055_p9_flow_status_querying.sql" dialect="MySQL" />
   </component>
 </project>

@@ -166,6 +166,8 @@ wcs:
     contextPath: /wcs
     api: /wms/sendOutTask
     cancelApi: /ams/communication/api/wms2rcs/tasks/cancel
+    # WMS通知WCS异常货位锁定/释放接口：POST {"wareCode":"P4","location":"1-2-3","isError":0}
+    cellErrorApi: /wms/cellError
     # WCS设备查询接口：GET，返回 {"code":200,"data":[{"code":"","name":"","ip":"","isOnline":1,"state":0,"locationCode":""}]}
     deviceInfoApi: /wms/deviceInfo/list
     deviceInfoTimeoutMs: 5000
@@ -240,7 +242,10 @@ xj:
         batch-validation-url: https://stg-sms.seagate.com/PckWebJsonAutoTest/Auto/Validate_Batch_Cartons
         batch-request-field: cartonIds
         connect-timeout-ms: 10000
-        read-timeout-ms: 10000
+        # P9 单箱查询（GetCartonStatus）读取超时：10 分钟（希捷接口正常约 2 分钟返回）
+        read-timeout-ms: 600000
+        # P9 批量校验（Validate_Batch_Cartons）读取超时：10 分钟
+        batch-read-timeout-ms: 600000
         outbound:
             # WCS branch-line destination/station code.
             to-cell-code: P9_OUT
